@@ -16,7 +16,7 @@ Logging message template will be taken from configuration.
 
 You can also provide custom message via `message` attribute of the annotations.
 ```java
-@LogDebug(message = "The sum of two numbers {a} and {b} is {retVal}")
+    @LogDebug(message = "The sum of two numbers {a} and {b} is {retVal}")
     public int sum(int a, int b) {
         return super.sum(a, b);
     }
