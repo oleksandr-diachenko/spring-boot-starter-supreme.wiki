@@ -1,1 +1,8 @@
-Supreme also have some validations. On the startup of the application Supreme will check matching of the variable with method parameters. So if you made some refactoring or just had a typo in the variable name your application will fail on startup
+Supreme also have some validations. On the startup of the application Supreme will check that variable indexes in range of method parameters. And will check that method returns some value if template requires it.
+```java
+    @LogDebug(message = "Value {1} will be printed and return {retVal}")
+    public void print(String message) {
+        // logic
+    }
+```
+This code will be checked and thrown exception on startup.
