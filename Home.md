@@ -1,1 +1,2 @@
-[[Quick start]]
+* [[Quick start]]
+* [[Code snippets]]
