@@ -6,3 +6,4 @@ Spring Boot Starter Supreme is a starter which will add annotations for easy log
 * [[How to]]
 * [[Configurations]]
 * [[Customised examples]]
+* [[Validations]]
