@@ -1,0 +1,1 @@
+Supreme also have some validations. On the startup of the application Supreme will check matching of the variable with method parameters. So if you made some refactoring or just had a typo in the variable name your application will fail on startup
